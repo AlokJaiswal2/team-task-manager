@@ -31,7 +31,7 @@ A simple full-stack app to **login, create tasks, and view tasks**.
 ### 1. Clone repo
 
 ```
-git clone <your-repo-link>
+git clone <https://github.com/AlokJaiswal2/team-task-manager>
 cd team-task-manager
 ```
 
